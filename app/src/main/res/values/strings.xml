@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClearSky</string>
+    <string name="accessibility_label">ClearSky auto-tap</string>
+    <string name="accessibility_summary">Lets ClearSky tap ad exit buttons that it finds on the screen.</string>
+    <string name="train_hint_1">Training: tap the exit icon on the ad</string>
+    <string name="train_hint_2">All learned icons are kept. The AI will watch that spot.</string>
+    <string name="accessibility_description">ClearSky watches the screen for ad exit buttons and taps them. It must be turned on so the app can send a tap to the screen. ClearSky does not read your text or your personal data.</string>
+</resources>
